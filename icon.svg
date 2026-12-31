@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <!-- monitor -->
+  <rect x="10" y="14" width="34" height="24" rx="3" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="22" y1="42" x2="32" y2="42" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="27" y1="38" x2="27" y2="42" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- OCR scan lines -->
+  <line x1="15" y1="21" x2="33" y2="21" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <line x1="15" y1="26" x2="28" y2="26" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <line x1="15" y1="31" x2="31" y2="31" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  <!-- cursor arrow -->
+  <path d="M38 30 L54 40 L46.5 42.5 L50.5 51 L46 53 L42 44.5 L36.5 49 Z" fill="#fbbf24" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- motion trail -->
+  <path d="M14 52 Q24 46 34 50" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 5" opacity="0.8"/>
+</svg>

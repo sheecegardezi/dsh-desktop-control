@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-desktop-control",
+  "version": "1.0.0",
+  "description": "See the monitors with GPU OCR and control the real mouse and keyboard with human-like motion on X11",
+  "author": "Sheece Gardezi",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sheecegardezi/dsh-desktop-control.git"
+  },
+  "homepage": "https://github.com/sheecegardezi/dsh-desktop-control#readme",
+  "keywords": ["dsh-plugin", "dsh", "computer-use", "ocr", "gpu", "x11", "mouse", "keyboard", "desktop-automation"],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./docs/*": "./docs/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "backend/xhelper.c",
+    "backend/server.py",
+    "skills",
+    "setup.sh",
+    "assets",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

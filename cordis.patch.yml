@@ -1,0 +1,6 @@
+- insert:
+    - id: desktop-control
+      name: '@local/dsh-desktop-control'
+      config:
+        display: ':1'
+        maxWidth: 1920

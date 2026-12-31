@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desktop control",
+    "description": "See the monitors with GPU-accelerated OCR (RapidOCR PP-OCRv6 on CUDA) and drive the real mouse and keyboard with human-like motion on X11: curved pointer paths, natural typing cadence, multi-monitor screenshots, text-targeted clicks, and before/after screen diffing.",
+    "detail": "docs/DETAIL.md"
+  }
+}
